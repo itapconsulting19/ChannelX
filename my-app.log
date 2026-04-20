@@ -1,0 +1,226 @@
+2026-04-17T16:12:34.922-05:00  INFO 24688 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 24688 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T16:12:34.924-05:00 DEBUG 24688 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T16:12:34.925-05:00  INFO 24688 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T16:12:35.568-05:00  INFO 24688 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T16:12:35.620-05:00  INFO 24688 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 2 JPA repository interfaces.
+2026-04-17T16:12:36.058-05:00  INFO 24688 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T16:12:36.074-05:00  INFO 24688 --- [chat-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17T16:12:36.074-05:00  INFO 24688 --- [chat-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-17T16:12:36.115-05:00  INFO 24688 --- [chat-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17T16:12:36.115-05:00  INFO 24688 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1144 ms
+2026-04-17T16:12:36.190-05:00  INFO 24688 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T16:12:36.372-05:00  INFO 24688 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1e79d43
+2026-04-17T16:12:36.373-05:00  INFO 24688 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T16:12:36.453-05:00  INFO 24688 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T16:12:36.453-05:00  INFO 24688 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T16:12:36.453-05:00  INFO 24688 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T16:12:36.468-05:00  INFO 24688 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T16:12:36.520-05:00  INFO 24688 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.029s)
+2026-04-17T16:12:36.544-05:00  INFO 24688 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T16:12:36.549-05:00  INFO 24688 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T16:12:36.658-05:00  INFO 24688 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T16:12:36.737-05:00  INFO 24688 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T16:12:36.774-05:00  INFO 24688 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T16:12:37.019-05:00  INFO 24688 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T16:12:37.074-05:00  WARN 24688 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T16:12:37.947-05:00  INFO 24688 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T16:12:37.989-05:00  INFO 24688 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T16:12:38.247-05:00  INFO 24688 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T16:12:38.760-05:00  WARN 24688 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T16:12:39.100-05:00  INFO 24688 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T16:12:39.107-05:00  INFO 24688 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 4.626 seconds (process running for 5.488)
+2026-04-17T16:13:34.096-05:00  INFO 24688 --- [chat-backend] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17T16:13:34.098-05:00  INFO 24688 --- [chat-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17T16:13:34.099-05:00  INFO 24688 --- [chat-backend] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-17T16:13:34.242-05:00 DEBUG 24688 --- [chat-backend] [http-nio-8080-exec-2] com.chat.app.service.MessageService      : User 2 sending message to 1
+2026-04-17T16:38:41.152-05:00  INFO 24688 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T16:38:41.163-05:00  INFO 24688 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T16:38:41.168-05:00  INFO 24688 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-17T16:39:29.851-05:00  INFO 37608 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 37608 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T16:39:29.854-05:00 DEBUG 37608 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T16:39:29.855-05:00  INFO 37608 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T16:39:31.279-05:00  INFO 37608 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T16:39:31.366-05:00  INFO 37608 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 76 ms. Found 2 JPA repository interfaces.
+2026-04-17T16:39:32.580-05:00  INFO 37608 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T16:39:32.598-05:00  INFO 37608 --- [chat-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17T16:39:32.598-05:00  INFO 37608 --- [chat-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-17T16:39:32.680-05:00  INFO 37608 --- [chat-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17T16:39:32.681-05:00  INFO 37608 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2747 ms
+2026-04-17T16:39:33.125-05:00  INFO 37608 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T16:39:33.350-05:00  INFO 37608 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@30fbc23
+2026-04-17T16:39:33.351-05:00  INFO 37608 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T16:39:33.466-05:00  INFO 37608 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T16:39:33.467-05:00  INFO 37608 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T16:39:33.467-05:00  INFO 37608 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T16:39:33.491-05:00  INFO 37608 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T16:39:33.566-05:00  INFO 37608 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.040s)
+2026-04-17T16:39:33.592-05:00  INFO 37608 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T16:39:33.599-05:00  INFO 37608 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T16:39:33.747-05:00  INFO 37608 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T16:39:33.859-05:00  INFO 37608 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T16:39:33.922-05:00  INFO 37608 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T16:39:34.324-05:00  INFO 37608 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T16:39:34.414-05:00  WARN 37608 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T16:39:35.453-05:00  INFO 37608 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T16:39:35.525-05:00  INFO 37608 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T16:39:35.823-05:00  INFO 37608 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T16:39:36.411-05:00  WARN 37608 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T16:39:37.103-05:00  INFO 37608 --- [chat-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-04-17T16:39:37.192-05:00  INFO 37608 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T16:39:37.204-05:00  INFO 37608 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 7.925 seconds (process running for 8.925)
+2026-04-17T16:39:37.860-05:00  INFO 37608 --- [chat-backend] [RMI TCP Connection(4)-192.168.1.234] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17T16:39:37.861-05:00  INFO 37608 --- [chat-backend] [RMI TCP Connection(4)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17T16:39:37.863-05:00  INFO 37608 --- [chat-backend] [RMI TCP Connection(4)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-17T16:39:38.471-05:00  INFO 37608 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T16:39:38.473-05:00  INFO 37608 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T16:39:38.478-05:00  INFO 37608 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-17T16:40:21.589-05:00  INFO 30476 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 30476 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T16:40:21.590-05:00 DEBUG 30476 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T16:40:21.592-05:00  INFO 30476 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T16:40:22.478-05:00  INFO 30476 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T16:40:22.526-05:00  INFO 30476 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 2 JPA repository interfaces.
+2026-04-17T16:40:23.251-05:00  INFO 30476 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T16:40:23.261-05:00  INFO 30476 --- [chat-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17T16:40:23.261-05:00  INFO 30476 --- [chat-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-17T16:40:23.305-05:00  INFO 30476 --- [chat-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17T16:40:23.305-05:00  INFO 30476 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1672 ms
+2026-04-17T16:40:23.543-05:00  INFO 30476 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T16:40:23.676-05:00  INFO 30476 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@6598caab
+2026-04-17T16:40:23.678-05:00  INFO 30476 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T16:40:23.743-05:00  INFO 30476 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T16:40:23.743-05:00  INFO 30476 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T16:40:23.743-05:00  INFO 30476 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T16:40:23.763-05:00  INFO 30476 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T16:40:23.837-05:00  INFO 30476 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.038s)
+2026-04-17T16:40:23.863-05:00  INFO 30476 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T16:40:23.869-05:00  INFO 30476 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T16:40:23.976-05:00  INFO 30476 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T16:40:24.051-05:00  INFO 30476 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T16:40:24.092-05:00  INFO 30476 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T16:40:24.331-05:00  INFO 30476 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T16:40:24.379-05:00  WARN 30476 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T16:40:25.142-05:00  INFO 30476 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T16:40:25.185-05:00  INFO 30476 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T16:40:25.434-05:00  INFO 30476 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T16:40:25.959-05:00  WARN 30476 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T16:40:26.588-05:00  INFO 30476 --- [chat-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-04-17T16:40:26.668-05:00  INFO 30476 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T16:40:26.679-05:00  INFO 30476 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 5.475 seconds (process running for 6.043)
+2026-04-17T16:40:26.941-05:00  INFO 30476 --- [chat-backend] [RMI TCP Connection(3)-192.168.1.234] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17T16:40:26.941-05:00  INFO 30476 --- [chat-backend] [RMI TCP Connection(3)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17T16:40:26.943-05:00  INFO 30476 --- [chat-backend] [RMI TCP Connection(3)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-04-17T18:32:07.656-05:00  WARN 30476 --- [chat-backend] [HikariPool-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h41m43s658ms316µs500ns).
+2026-04-17T18:32:25.683-05:00  INFO 30476 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:32:25.691-05:00  INFO 30476 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T18:32:25.697-05:00  INFO 30476 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-17T18:32:31.257-05:00  INFO 39956 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 39956 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T18:32:31.259-05:00 DEBUG 39956 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T18:32:31.261-05:00  INFO 39956 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T18:32:32.553-05:00  INFO 39956 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T18:32:32.614-05:00  INFO 39956 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 52 ms. Found 2 JPA repository interfaces.
+2026-04-17T18:32:33.505-05:00  INFO 39956 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T18:32:33.583-05:00  INFO 39956 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2257 ms
+2026-04-17T18:32:33.893-05:00  INFO 39956 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T18:32:34.068-05:00  INFO 39956 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7ff6804a
+2026-04-17T18:32:34.071-05:00  INFO 39956 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T18:32:34.197-05:00  INFO 39956 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T18:32:34.197-05:00  INFO 39956 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T18:32:34.198-05:00  INFO 39956 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T18:32:34.222-05:00  INFO 39956 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T18:32:34.340-05:00  INFO 39956 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.056s)
+2026-04-17T18:32:34.422-05:00  INFO 39956 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T18:32:34.435-05:00  INFO 39956 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T18:32:34.566-05:00  INFO 39956 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T18:32:34.666-05:00  INFO 39956 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T18:32:34.705-05:00  INFO 39956 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T18:32:34.980-05:00  INFO 39956 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T18:32:35.059-05:00  WARN 39956 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T18:32:36.213-05:00  INFO 39956 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T18:32:36.301-05:00  INFO 39956 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:32:36.663-05:00  INFO 39956 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T18:32:37.479-05:00  WARN 39956 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T18:32:38.639-05:00  INFO 39956 --- [chat-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-04-17T18:32:38.782-05:00  INFO 39956 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T18:32:38.803-05:00  INFO 39956 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 8.11 seconds (process running for 10.143)
+2026-04-17T18:32:38.817-05:00  INFO 39956 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:32:38.820-05:00  INFO 39956 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T18:32:38.829-05:00  INFO 39956 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-17T18:38:37.967-05:00  INFO 36564 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 36564 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T18:38:37.970-05:00 DEBUG 36564 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T18:38:37.971-05:00  INFO 36564 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T18:38:39.001-05:00  INFO 36564 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T18:38:39.059-05:00  INFO 36564 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 2 JPA repository interfaces.
+2026-04-17T18:38:39.908-05:00  INFO 36564 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T18:38:39.922-05:00  INFO 36564 --- [chat-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17T18:38:39.924-05:00  INFO 36564 --- [chat-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-17T18:38:39.989-05:00  INFO 36564 --- [chat-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17T18:38:39.989-05:00  INFO 36564 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1970 ms
+2026-04-17T18:38:40.280-05:00  INFO 36564 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T18:38:40.480-05:00  INFO 36564 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@85ab964
+2026-04-17T18:38:40.482-05:00  INFO 36564 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T18:38:40.583-05:00  INFO 36564 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T18:38:40.583-05:00  INFO 36564 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T18:38:40.583-05:00  INFO 36564 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T18:38:40.603-05:00  INFO 36564 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T18:38:40.696-05:00  INFO 36564 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.041s)
+2026-04-17T18:38:40.720-05:00  INFO 36564 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T18:38:40.726-05:00  INFO 36564 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T18:38:40.859-05:00  INFO 36564 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T18:38:40.948-05:00  INFO 36564 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T18:38:40.992-05:00  INFO 36564 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T18:38:41.298-05:00  INFO 36564 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T18:38:41.399-05:00  WARN 36564 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T18:38:42.678-05:00  INFO 36564 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T18:38:42.758-05:00  INFO 36564 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:38:43.106-05:00  INFO 36564 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T18:38:43.865-05:00  WARN 36564 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T18:38:44.883-05:00  INFO 36564 --- [chat-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-04-17T18:38:44.981-05:00  INFO 36564 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T18:38:44.995-05:00  INFO 36564 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 7.56 seconds (process running for 8.519)
+2026-04-17T18:38:45.558-05:00  INFO 36564 --- [chat-backend] [RMI TCP Connection(2)-192.168.1.234] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17T18:38:45.560-05:00  INFO 36564 --- [chat-backend] [RMI TCP Connection(2)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17T18:38:45.562-05:00  INFO 36564 --- [chat-backend] [RMI TCP Connection(2)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-04-17T18:49:12.050-05:00 DEBUG 36564 --- [chat-backend] [http-nio-8080-exec-10] com.chat.app.service.MessageService      : User 2 sending message to 1
+2026-04-17T18:49:15.169-05:00 DEBUG 36564 --- [chat-backend] [http-nio-8080-exec-3] com.chat.app.service.MessageService      : User 2 sending message to 1
+2026-04-17T18:49:50.308-05:00  INFO 36564 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:49:50.312-05:00  INFO 36564 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T18:49:50.326-05:00  INFO 36564 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-04-17T18:49:52.801-05:00  INFO 41920 --- [chat-backend] [main] com.chat.app.ChatApplication             : Starting ChatApplication using Java 21.0.9 with PID 41920 (C:\Users\jeeva\Gen AI Projects\Chat Application\target\classes started by jeeva in C:\Users\jeeva\Gen AI Projects\Chat Application)
+2026-04-17T18:49:52.801-05:00 DEBUG 41920 --- [chat-backend] [main] com.chat.app.ChatApplication             : Running with Spring Boot v3.2.4, Spring v6.1.5
+2026-04-17T18:49:52.803-05:00  INFO 41920 --- [chat-backend] [main] com.chat.app.ChatApplication             : No active profile set, falling back to 1 default profile: "default"
+2026-04-17T18:49:54.044-05:00  INFO 41920 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-17T18:49:54.134-05:00  INFO 41920 --- [chat-backend] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 79 ms. Found 2 JPA repository interfaces.
+2026-04-17T18:49:55.178-05:00  INFO 41920 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-04-17T18:49:55.206-05:00  INFO 41920 --- [chat-backend] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-17T18:49:55.207-05:00  INFO 41920 --- [chat-backend] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-04-17T18:49:55.341-05:00  INFO 41920 --- [chat-backend] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-17T18:49:55.342-05:00  INFO 41920 --- [chat-backend] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2482 ms
+2026-04-17T18:49:55.780-05:00  INFO 41920 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-17T18:49:55.981-05:00  INFO 41920 --- [chat-backend] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4fd80300
+2026-04-17T18:49:55.984-05:00  INFO 41920 --- [chat-backend] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-17T18:49:56.178-05:00  INFO 41920 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : Flyway Community Edition 9.22.3 by Redgate
+2026-04-17T18:49:56.179-05:00  INFO 41920 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : See release notes here: https://rd.gt/416ObMi
+2026-04-17T18:49:56.179-05:00  INFO 41920 --- [chat-backend] [main] o.f.c.internal.license.VersionPrinter    : 
+2026-04-17T18:49:56.213-05:00  INFO 41920 --- [chat-backend] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5433/chatdb (PostgreSQL 15.17)
+2026-04-17T18:49:56.312-05:00  INFO 41920 --- [chat-backend] [main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.058s)
+2026-04-17T18:49:56.354-05:00  INFO 41920 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-04-17T18:49:56.363-05:00  INFO 41920 --- [chat-backend] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-04-17T18:49:56.566-05:00  INFO 41920 --- [chat-backend] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-17T18:49:56.703-05:00  INFO 41920 --- [chat-backend] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-17T18:49:56.783-05:00  INFO 41920 --- [chat-backend] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-17T18:49:57.371-05:00  INFO 41920 --- [chat-backend] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-17T18:49:57.524-05:00  WARN 41920 --- [chat-backend] [main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-17T18:50:00.140-05:00  INFO 41920 --- [chat-backend] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-17T18:50:00.232-05:00  INFO 41920 --- [chat-backend] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T18:50:00.948-05:00  INFO 41920 --- [chat-backend] [main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-17T18:50:02.665-05:00  WARN 41920 --- [chat-backend] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-17T18:50:04.588-05:00  INFO 41920 --- [chat-backend] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoint(s) beneath base path '/actuator'
+2026-04-17T18:50:04.885-05:00  INFO 41920 --- [chat-backend] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-04-17T18:50:04.917-05:00  INFO 41920 --- [chat-backend] [main] com.chat.app.ChatApplication             : Started ChatApplication in 12.595 seconds (process running for 13.336)
+2026-04-17T18:50:05.522-05:00  INFO 41920 --- [chat-backend] [RMI TCP Connection(5)-192.168.1.234] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-17T18:50:05.522-05:00  INFO 41920 --- [chat-backend] [RMI TCP Connection(5)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-17T18:50:05.530-05:00  INFO 41920 --- [chat-backend] [RMI TCP Connection(5)-192.168.1.234] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+2026-04-17T18:58:29.367-05:00 DEBUG 41920 --- [chat-backend] [http-nio-8080-exec-6] com.chat.app.service.MessageService      : User 2 sending message to 1
+2026-04-17T19:11:34.746-05:00  INFO 41920 --- [chat-backend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-17T19:11:34.759-05:00  INFO 41920 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-17T19:11:34.773-05:00  INFO 41920 --- [chat-backend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
