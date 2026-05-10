@@ -9,6 +9,8 @@ A modular, clean, and extensible Spring Boot backend for a 1-to-1 chat applicati
 - RESTful API with validation and global exception handling.
 - Flyway database migrations for reliable schema updates.
 
+Hello, This is X.
+
 ## Architecture
 The application is structured using a Clean Architecture approach:
 - **Controllers:** Handles HTTP interactions and payload validation.
